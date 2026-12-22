@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Local SQLite database & uploads (auto-created & seeded on startup)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/uploads/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+node_modules/
+dist/
